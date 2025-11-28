@@ -1,0 +1,11 @@
+name: style_mnu
+version: '1.0-SNAPSHOT'
+main: org.mnu.style_mnu.Style_mnu
+api-version: '1.21'
+commands:
+  title:
+    description: 칭호 관련 명령어입니다.
+    usage: /<command>
+    # permission 과 permission-message 줄을 완전히 제거하거나 주석 처리(#) 합니다.
+    # permission: style_mnu.command.title
+    # permission-message: 이 명령어를 사용할 권한이 없습니다.

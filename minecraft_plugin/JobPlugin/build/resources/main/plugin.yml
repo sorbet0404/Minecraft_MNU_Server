@@ -1,0 +1,148 @@
+name: JobPlugin
+version: "1.0-SNAPSHOT"
+main: org.mnu.jobPlugin.JobPlugin
+api-version: "1.21"
+description: 플레이어에게 전공/부전공 직업을 부여하고 고유 능력을 제공합니다.
+
+depend: [Vault]
+softdepend: [TheosisEconomy]
+
+commands:
+  전직:
+    description: 직업을 선택하거나, 직업 목록을 봅니다.
+    usage: /전직 <전공> <부전공> 또는 /전직 목록
+    aliases: [job, 직업, changejob]
+
+  전직확정:
+    description: (내부용) 전직 확정 처리
+    usage: /전직확정
+    permission: jobplugin.job.confirm
+    permission-message: "§c전직 확정은 시스템을 통해서만 가능합니다."
+
+  전직취소:
+    description: (내부용) 전직 취소 처리
+    usage: /전직취소
+    permission: jobplugin.job.cancel
+    permission-message: "§c전직 취소는 시스템을 통해서만 가능합니다."
+
+  전직바꾸기:
+    description: "[관리자] 플레이어의 직업을 강제로 변경합니다."
+    usage: /전직바꾸기 <플레이어> <전공> <부전공>
+    permission: jobplugin.admin.change
+    permission-message: "§c당신은 이 명령어를 사용할 권한이 없습니다."
+
+  전직해제:
+    description: "[관리자] 플레이어의 직업을 초기화합니다."
+    usage: /전직해제 <플레이어>
+    permission: jobplugin.admin.reset
+    permission-message: "§c당신은 이 명령어를 사용할 권한이 없습니다."
+
+  케인지급:
+    description: 케인 소드를 지급합니다 (관리자 전용)
+    usage: /케인지급 <재질|all> [플레이어] [수량]
+    permission: job.cane.give
+
+  투자금액:
+    description: 겜블러 투자 금액 설정
+    usage: "/투자금액 <금액>"
+    permission: job.gambler
+    permission-message: "§c도박사 전용 명령어입니다."
+
+  계좌이체:
+    description: 다른 플레이어에게 돈을 보냅니다.
+    usage: /계좌이체 <플레이어> <금액>
+    aliases: [송금, transfer]
+    permission: jobplugin.econ.transfer
+
+  재산압류:
+    description: "[관리자] 대상 플레이어의 재산을 압류합니다."
+    usage: /재산압류 <플레이어> <금액|all>
+    permission: jobplugin.admin.seize
+
+  재산설정:
+    description: "[관리자] 대상 플레이어의 재산을 특정 금액으로 설정합니다."
+    usage: /재산설정 <플레이어> <금액>
+    permission: jobplugin.admin.setwealth
+
+  금액확인:
+    description: "[관리자] 플레이어의 재산을 조회합니다."
+    usage: /금액확인 <플레이어>
+    aliases: [balancecheck]
+    permission: jobplugin.econ.balance.view
+
+  송금차단:
+    description: (본인) 다른 사람이 나에게 송금하지 못하도록 차단합니다.
+    usage: /송금차단
+    permission: jobplugin.econ.block.toggle
+
+  송금허용:
+    description: (본인) 송금 차단을 해제합니다.
+    usage: /송금허용
+    permission: jobplugin.econ.block.toggle
+
+  송금차단설정:
+    description: "[관리자] 대상 플레이어의 '받기 차단'을 on/off 합니다."
+    usage: /송금차단설정 <플레이어> <on|off>
+    permission: jobplugin.admin.block.receive
+
+  송금금지설정:
+    description: "[관리자] 대상 플레이어의 '보내기 금지'를 on/off 합니다."
+    usage: /송금금지설정 <플레이어> <on|off>
+    permission: jobplugin.admin.block.send
+
+  일괄지급:
+    description: "[관리자] 온라인 모든 플레이어에게 금액을 지급합니다."
+    usage: /일괄지급 <금액>
+    permission: jobplugin.admin.giveall
+
+  거래로그:
+    description: "[관리자] 오늘 경제 로그의 마지막 N줄을 확인합니다."
+    usage: /거래로그 [줄수]
+    permission: jobplugin.admin.log
+
+  도움말:
+    description: 플러그인의 명령어 도움말을 표시합니다.
+    usage: /도움말 [페이지] [검색어...]
+    aliases: [help, 서버도움말]
+    permission: jobplugin.help
+
+  기초물품:
+    description: 기초 물품(돌 세트 + 가죽 갑옷)을 지급합니다.
+    usage: /기초물품 지급 [플레이어]
+    permission: jobplugin.kit.basic
+
+permissions:
+  jobplugin.admin.change:
+    default: op
+  jobplugin.admin.reset:
+    default: op
+  jobplugin.econ.transfer:
+    default: true
+  jobplugin.econ.balance.view:
+    default: op
+  jobplugin.econ.block.toggle:
+    default: true
+  jobplugin.admin.seize:
+    default: op
+  jobplugin.admin.setwealth:
+    default: op
+  jobplugin.admin.giveall:
+    default: op
+  jobplugin.admin.block.receive:
+    default: op
+  jobplugin.admin.block.send:
+    default: op
+  jobplugin.admin.log:
+    default: op
+  job.gambler:
+    default: true
+
+  jobplugin.help:
+    default: true
+  jobplugin.kit.basic:
+    default: true
+  jobplugin.kit.basic.others:
+    default: op
+  job.cane.give:
+    description: 케인 소드 지급 권한
+    default: op

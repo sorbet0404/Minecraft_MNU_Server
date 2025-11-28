@@ -1,0 +1,59 @@
+log:
+  enabled: true           # 로그 저장 켜기/끄기 (플러그인 공용)
+  timezone: "Asia/Seoul"  # 로그 날짜 기준
+  retentionDays: 30       # 보관 일수(초과분 자동 삭제)
+  charset: "UTF-8"        # "UTF-8" 또는 "MS949"
+  utf8bom: true           # charset이 UTF-8일 때 BOM을 앞에 붙여 Excel 호환↑
+
+gambler:
+  cooldowns:
+    lucky_coin_sec: 20
+    lucky_punch_sec: 30
+    invest_sec: 60
+    last_dance_sec: 150
+
+  invest:
+    min: 10000
+    max: 100000
+    duration_sec: 20
+
+  lucky_coin:
+    count: 5
+    heads_color: "#FDF7AA"
+    tails_color: "#311F0E"
+    unknown_color: "#BA8B4E"   # 뒷면 색 (코드가 이 값을 사용)
+
+  # ↓↓↓ 룰렛 개편으로 아래 세 키는 더 이상 쓰지 않음(남겨도 무방/삭제 가능)
+  pool:
+    buffs: [ ATK, MOVESPD, DEF, REGEN, CRIT, MONEY_GAIN, ATK_SPEED ]
+    # BLIND, POISON2_10S 는 코드가 7초 고정확률로 따로 처리하므로 제외 권장
+    debuffs: [ MOVESPD_DOWN, DMG_TAKEN_UP, MONEY_LOSS, INSTANT_HP_LOSS ]
+
+  weights:
+    buffs:
+      ATK: 1.0
+      MOVESPD: 1.0
+      DEF: 1.0
+      REGEN: 1.0
+      CRIT: 1.0
+      MONEY_GAIN: 1.0
+      ATK_SPEED: 1.0
+    debuffs:
+      MOVESPD_DOWN: 1.0
+      DMG_TAKEN_UP: 1.0
+      MONEY_LOSS: 1.0
+      INSTANT_HP_LOSS: 1.0
+
+  last_dance:
+    damage_cap: 200
+    range_cap: 40
+    rise_height: 2.0
+    rise_delay_ticks: 20
+    damage_piecewise:
+      low_threshold: 100000
+      # 아래 formula들은 문서용(코드 미사용)
+      low_formula: "sqrt(money/20)"
+      high_base: 70.71
+      high_formula: "70.71 + sqrt((money - 100000)/10)"
+    # 아래 formula도 문서용(코드 미사용)
+    range_formula: "sqrt(money/1000)"

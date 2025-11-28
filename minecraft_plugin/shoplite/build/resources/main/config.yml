@@ -1,0 +1,14 @@
+shops:
+  default:                # ← shopKey
+    title: "&aServer Shop"
+    size: 54
+    dynamicPricing:
+      enabled: true
+      elasticity: 0.01
+      floor: 20
+      ceiling: 20
+      windowSeconds: 30   # ← 여기에 정확히!
+    items:
+      - material: OAK_LOG
+        baseBuyPrice: 30
+        baseSellPrice: 30

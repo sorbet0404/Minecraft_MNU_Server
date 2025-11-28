@@ -1,0 +1,232 @@
+# 사용 가능한 칭호 목록 ( § 기호를 사용하며, 값은 따옴표로 감쌉니다 )
+availableTitles:
+  뉴비:
+    title: '§#5EA152§l뉴비'
+    description: '파릇파릇~'
+  디맥사랑꾼:
+    title: '§#F8D56D§l디§#EC626D§l맥§f§l사랑꾼'
+    description: '디맥하러 가자~'
+  감자학살자:
+    title: '§#B48050§l감자학살자'
+    description: '감자가 좋아'
+  귀살대:
+    title: '§#F9DA5C§l귀§#AC292C§l살§f§l대'
+    description: '우마이!'
+  회사원:
+    title: '§#6A6B6D§l회사원'
+    description: '죽여줘'
+  도로롱:
+    title: '§#F0B0C6§l도로§#85739D§l롱'
+    description: 'Nikke 고수가 될거야 Doro~'
+  대학원(진):
+    title: '§#386FBA§l대학원§f§l(진)'
+    description: '700넘겨와라 애송이'
+  쓰레기:
+    title: '§#C4C3C3§l쓰레기'
+    description: '야 쓰레기 작은 고추의 매운 맛을 보여주마'
+  선생:
+    title: '§#00d6fa§l선§#ffffff§l생'
+    description: '블루 아카이브'
+  개척자:
+    title: '§#DCC06E§l개척§#252324§l자'
+    description: '규칙은 깨라고 있는거야!'
+  관리자:
+    title: '§#601411§l관리§#EEA624§l자'
+    description: '째깍 째깍 댕댕'
+  메짱:
+    title: '§#E78C3A§l메§#ffffff§l짱'
+    description: '게임은 게임으로 봐주세요'
+  쌀숭이:
+    title: '§#F8E968§l쌀§#7B6B47§l숭이'
+    description: '200만 지르면~'
+  최초의쌀숭이:
+    title: '§k§#E78C3A§l최초의§r §l§#F8E968§l쌀§#7B6B47§l숭이'
+    description: '쌀은 어디서부터 시작 됐을까?'
+  밀레시안:
+    title: '§#FFFFFF§l밀§#F5F5F5§l레§#F0F0F0§l시§#EFEFEF§l안'
+    description: '(0.0.0)이랑 (0.0.12)랑 달라요?'
+  몬스터학살자:
+    title: '§#A00000§l몬스터 §#FF3333§l학살자'
+    description: '밤이 두렵지 않습니다.'
+  네더탐험가:
+    title: '§#993134§l네더 §#A1A1A1§l탐험가'
+    description: '황금 줄게~ 진주 다오~'
+  토익족고수:
+    title: '§#3399FF§l토익 §#66CCFF§l족§#00FF7F§l고수'
+    description: 'I am a boy. You are a girl.'
+  토익고수:
+    title: '§#228B22§l토익고수'
+    description: 'Hello, World!'
+  농사꾼:
+    title: '§#228B22§l농사§#ffffff§l꾼'
+    description: '땀의 가치를 아는 자'
+  아무튼대단함:
+    title: '§#228B22§l아무튼 §#EEC058§l대단함'
+    description: '어 왜 받았지?'
+  새벽의전사:
+    title: '§#0B0B2F§l새벽의 §#EEC058§l전사'
+    description: '얼리버드 기상!!!!'
+    animation:
+      enabled: true
+      # ▼▼▼▼▼ [수정] 애니메이션 적용 대상을 '새벽의'로 변경 ▼▼▼▼▼
+      text: "새벽의"
+      # ▼▼▼▼▼ [수정] 고정 접두사를 굵은 글씨(§l)로만 설정 ▼▼▼▼▼
+      prefix: "§l"
+      # ▼▼▼▼▼ [수정] 고정 접미사로 ' 전사'를 추가 ▼▼▼▼▼
+      suffix: " §#EEC058전사"
+      # ▼▼▼▼▼ [수정] '새벽의' 글씨에 적용될 색상 목록 ▼▼▼▼▼
+      colors:
+        - "#0B0B2F"
+        - "#0D0D33"
+        - "#0F0F37"
+        - "#12123C"
+        - "#151540"
+        - "#1A1A45"
+        - "#1F1F4A"
+        - "#252550"
+        - "#2D2D5A"
+        - "#353565"
+  콜렉터:
+    title: '§#EFECD1§l콜렉터'
+    description: '수집이 제일 쉬웠어요.'
+  레드의라이벌:
+    title: '§#AA2338§l레드의 §#ffffff§l라이벌'
+    description: '가라, 몬스터볼!'
+  종달새:
+    title: '§#8DC6EC§l종§#6DABF0§l달§#43447B§l새'
+    description: '짹짹'
+  드워프:
+    title: '§#ffffff§l드워프'
+    description: '곡괭이와 나는 한 몸'
+  엘프:
+    title: '§#ffffff§l엘프'
+    description: '숲은 나의 친구'
+  리인카네이션:
+    title: '§#35005C§l리인카네이션'
+    description: '죽음을 거스르는 자'
+  마이데이:
+    title: '§#FF4D4D§l마이데이'
+    description: '결코 다시 전쟁'
+  뾰로롱:
+    title: '§#FFFFFF§l뾰로롱'
+    description: '왓삐~★'
+    animation:
+      enabled: true
+      text: "뾰로롱"
+      prefix: "§l"
+      suffix: ""
+      colors:
+        - "#FFFFFF"
+        - "#FFF9E6"
+        - "#FFF3CC"
+        - "#FFEFB3"
+        - "#FFEA99"
+        - "#FFE680"
+        - "#FFE266"
+        - "#FFDD4D"
+        - "#FFD933"
+        - "#FFD41A"
+        - "#FFD000"
+  마라토너:
+    title: '§#FFD700§l마라토너'
+    description: '지치지 않는 두 다리'
+  점프킹:
+    title: '§#5187AC§l점프§#DDD180§l킹'
+    description: '스페이스 바가 닳도록'
+  시즌1투신:
+    title: '§#ffffff§l시즌 §l1 §c§l투신'
+    description: '시즌 1 최강의 증표'
+    animation:
+      enabled: true
+      # ▼▼▼▼▼ [수정] 애니메이션 텍스트와 접두사/접미사 분리 ▼▼▼▼▼
+      text: "투신"
+      prefix: "§l§#ffffff시즌 1 "
+      suffix: "" # 투신은 접미사가 필요 없습니다.
+      colors:
+        - "#FF0000"
+        - "#F01010"
+        - "#E02020"
+        - "#D03030"
+        - "#C04040"
+        - "#A03030"
+        - "#802020"
+        - "#601818"
+        - "#401010"
+        - "#2D0808"
+  킬러퀸:
+    title: '§#C71585§l킬러퀸'
+    description: '킬러 퀸 『제3의 폭탄』 BITE THE DUST!'
+  베어그릴스:
+    title: '§#8B4513§l베어그릴스'
+    description: '좀비는 훌륭한 단백질 공급원이죠.'
+  클리너:
+    title: '§#F4A70C§l클리너'
+    description: '불로 소독하라'
+    animation:
+      enabled: true
+      # ▼▼▼▼▼ [수정] 애니메이션 텍스트와 접두사/접미사 분리 ▼▼▼▼▼
+      text: "클리너"
+      prefix: "§l"
+      suffix: "" # 클리너는 접미사가 필요 없습니다.
+      colors:
+        - "#FFF3B0"
+        - "#FFE08A"
+        - "#FFD166"
+        - "#FFB347"
+        - "#FF8C42"
+        - "#F3722C"
+        - "#D94C1A"
+        - "#B83218"
+        - "#8F1A12"
+        - "#5C0A0A"
+  파이러버:
+    title: '§#FFD700§l파이§#ffffff§l러버'
+    description: '3.141592...'
+  상인:
+    title: '§#ffd000§l상인'
+    description: '신뢰의 상징'
+  Kirb:
+    title: '§#F3A5AA§lKirb§#ffd000§l★'
+    description: 'POYO'
+  KARTRIDER:
+    title: '§#FFB701§l§oKART§#50AC26§l§oR§#FFB701§l§oIDER'
+    description: '2004.08.18~2024.03.31'
+  타짜:
+    title: '§#A82D29§l타짜'
+    description: '난 딴 돈의 반만 가져가.'
+  아귀:
+    title: '§#A82D29§l아귀'
+    description: '동작 그만, 밑장빼기냐?'
+  사쿠라여?:
+    title: '§#ffd9e5§l사쿠라여?'
+    description: '사쿠라네? 사쿠라야?'
+
+# 플레이어별 칭호 데이터 (이 부분은 플러그인이 자동으로 관리합니다)
+titles:
+  05a613e6-aca6-4cea-9cdf-3227865aae6e: 귀살대
+special_locations:
+  teacher_box: # '선생' 칭호를 위한 설정
+    world: "world" # 상자가 위치할 월드 이름
+    x: 100
+    y: 100
+    z: 100
+    title_to_award: "선생"
+    # 나중에 사용할 시간 조건 (주석 처리)
+    # required_time_hour: 3
+    # required_time_minute: 14
+  manager_box: # '관리자' 칭호를 위한 설정
+    world: "world"
+    x: 12
+    y: 60
+    z: 365
+    title_to_award: "관리자"
+    # 나중에 사용할 시간 조건 (주석 처리)
+    # required_time_hour: 11
+    # required_time_minute: 40
+  pioneer_trashcan: # '개척자' 칭호를 위한 설정
+    world: "world"
+    x: 0 # 쓰레기통의 정확한 좌표로 수정해주세요.
+    y: 64
+    z: 0
+    title_to_award: "개척자"
+    required_interactions: 50 # 50번 상호작용 필요

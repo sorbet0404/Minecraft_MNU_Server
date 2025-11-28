@@ -1,0 +1,25 @@
+name: ShopLite
+main: org.mnu.shoplite.ShopLitePlugin
+version: ${version}
+api-version: '1.21'
+depend: [Vault]
+
+commands:
+  shop:
+    description: Open & manage shops
+    usage: |
+      /shop [shopKey]
+      /shop select <상점이름>
+      /shop unselect
+      /shop modify <상점이름>
+      /shop allclear
+      /shop reset
+    permission: shoplite.use
+
+
+permissions:
+  shoplite.use:
+    default: true
+  shoplite.admin:
+    default: op
+
